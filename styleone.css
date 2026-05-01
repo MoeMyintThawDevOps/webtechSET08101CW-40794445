@@ -1,0 +1,290 @@
+body{
+    margin:0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar{
+    background-color: skyblue;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    padding: 20px 40px;
+}
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+.navtags{
+    list-style:none;
+    display:flex;
+    gap:80px;
+    margin: 0;
+}
+.navtags li{
+    display:inline;
+}
+.nav-links a{
+    text-decoration: none;
+    color:white;
+    font-size:18px;
+    font-weight: 500;
+    transition:0.3s;
+}
+.nav-links a:hover{
+    color:black;
+}
+
+.foot{
+    background-color: skyblue;
+    color: white;
+    padding: 30px 60px;
+}
+.footer{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+.footerparts{
+    width:30%;
+}
+.footerparts a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin:6px 0;
+}
+.footer-column a:hover{
+    color:black;
+}
+.footermedia a{
+    display:inline-block;
+    margin-right:10px;
+    font-size:20px;
+}
+.footerright{
+    text-align:center;
+    margin-top:25px;
+    border-top:1px solid white;
+    padding-top:15px;
+}
+.about{
+    padding:40px;
+    text-align:center;
+    }
+    
+.contenttext{
+    color:skyblue;
+    text-align:center;
+
+    }
+.contact{
+    padding:40px;
+    text-align:center;
+    }
+.faq{
+    padding:40px;
+    text-align:center;
+    }
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    }
+button{
+    background:skyblue;
+    color:white;
+    border: solid;
+    padding:10px 20px;
+    }        
+button:hover{
+    background:black;
+    } 
+.feedback{
+    padding:40px;
+    text-align:center;
+    }  
+.pets{
+    padding:40px;
+    text-align:center;
+    }
+table{
+    width: 80%;
+    margin: auto;
+    
+}
+th, td{
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    color: skyblue;
+}
+th{
+    background: #f2f2f2;
+    font-weight: bolder;
+}
+tr:hover{
+    background: rgb(181, 205, 214);
+    }
+.decidepet{
+    text-align: center;
+    box-align: center;
+    margin-bottom: 15px;
+}
+.activities{
+    box-align: center;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#go-to-play{
+    text-align: center;
+    color: skyblue;
+    font-weight: bold;
+}
+
+#go-to-play a{
+    display: inline-block;
+    color: skyblue;           /* Sets the link color */
+    text-decoration: none;
+}
+
+#go-to-play a:hover {
+    background-color: skyblue;
+    color: white;             /* Flips colors when hovering */
+}
+
+#training-game {
+    text-align: center;
+}
+
+.hidden { display: none; }
+.view { animation: fadeIn 0.5s; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.bar-bg { background: white; 
+    height: 14px; 
+    width: 200px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.fill {
+    height: 100%;
+    background-color: green;
+    transition: width 0.5s;
+}
+
+#maze {
+    width: 300px;
+    height: 15px;
+    background: gray;
+    margin: 20px auto;
+    position: relative;
+    border: 4px solid #555;
+}
+
+#pet-look {
+    width: 120px;
+    height: 110px;
+    background-color: skyblue;
+    margin: 40px auto;
+    position: relative;
+    border: 4px solid #333;
+    border-radius: 50% 50% 45% 45%;
+}
+
+.ear {
+    width: 30px;
+    height: 30px;
+    background: skyblue;
+    border: 3px solid;
+    border-radius: 50%;
+    position: absolute;
+    top: -15px;
+    z-index: -1;
+}
+
+.ear.left {
+    left: 20px;
+}
+
+.ear.right {
+    right: 20px;
+}
+
+.eye {
+    width: 15px;
+    height: 10px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+}
+
+.eye.left { left: 45px; }
+.eye.right { right: 45px; }
+
+.mouth {
+    width: 20px;
+    height: 10px;
+    border-radius: 0 0 10px 10px;
+    border-bottom: 3px solid black;
+    position: absolute;
+    top: 70px;
+    left: 55px;
+}
+
+.paw {
+    width: 20px;
+    height: 20px;
+    background: #fb5a24;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+}
+
+.paw.left { left: 30px; }
+.paw.right { right: 30px; }
+
+.bar-bg { background: #eee; 
+    height: 14px; 
+    border-radius: 7px; 
+    overflow: hidden; 
+    margin-top: 4px; }
+
+.fill { height: 100%; 
+    background: #2ecc71; 
+    width: 100%; 
+    transition: width 0.4s; }
+
+/* Maze Board */
+#maze { width: 280px; 
+    height: 280px; 
+    background: #2c3e50; 
+    margin: 15px auto; 
+    position: relative; }
+
+#player { width: 20px; 
+    height: 20px; 
+    background: white; 
+    position: absolute; 
+    border-radius: 4px; 
+    transition: 0.1s; }
+
+#pray { width: 20px; 
+    height: 20px; 
+    background: greenyellow; 
+    position: absolute; 
+    bottom: 0; 
+    right: 0; }
+
+button { padding: 10px 15px; 
+    margin: 5px; border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-weight: bold; }
+
+.btn-save { background: skyblue; 
+    color: white; }
